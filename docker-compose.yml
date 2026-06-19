@@ -1,0 +1,10 @@
+services:
+  ytsave-pro:
+    build: .
+    ports:
+      - "8829:8829"
+    volumes:
+      - ./downloads:/app/downloads
+    environment:
+      - PORT=8829
+    restart: always

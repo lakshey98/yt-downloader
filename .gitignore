@@ -1,0 +1,54 @@
+# Python virtual environments & caching
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node / frontend dependencies
+frontend/node_modules/
+node_modules/
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production frontend build output (Vercel/Docker builds from source)
+frontend/dist/
+dist/
+build/
+
+# Local media downloads (prevents pushing downloaded videos/audio)
+downloads/
+backend/downloads/
+*.mp4
+*.mp3
+*.wav
+
+# Local portable FFmpeg binaries
+backend/bin/
+bin/
+
+# IDE configurations and system files
+.vscode/
+.idea/
+.project
+.pydevproject
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Local environment configuration secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
+cookies.txt
